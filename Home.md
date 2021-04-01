@@ -1,6 +1,6 @@
 ### Git commit message convention
 ```
-<type>(<scope>): <subject>
+<!type>(<?scope>): <subject>
 ```
 #### "type" must be one of the following mentioned below!
 - build: Build related changes (eg: npm related/ adding external dependencies)
