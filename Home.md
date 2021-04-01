@@ -1,8 +1,8 @@
 ### Git commit message convention
 ```
-<!type>(<?scope>): <subject>
+[!type](<?scope>): <subject>
 ```
-#### "type" must be one of the following mentioned below!
+#### the "type" is required and must be one of the following mentioned below!
 - build: Build related changes (eg: npm related/ adding external dependencies)
 - chore: A code change that external user won't see (eg: change to .gitignore file or .prettierrc file)
 - feat: A new feature
@@ -13,7 +13,7 @@
 - style: A code that is related to styling
 - test: Adding new test or making changes to existing test
 
-#### "Scope" is optional and must be one of the following mentioned below!
+#### the "Scope" is optional and must be one of the following mentioned below!
 - auth: a code related to the authentication process
 - blade: a new blade page have been added or a change to a blade file
 - comp: change or new blade component
