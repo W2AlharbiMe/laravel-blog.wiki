@@ -25,7 +25,7 @@
 - migration: a new migration have been added or changed existing migration
 - factory: a new factory have been added or changed existing factory
 - seed: a new seeder have been added or changed existing seeder
-- f(number): group related features commits **(it's only work if the commit have [feat] type)**
+- f(number-identifier): group related features commits **(it's only work if the commit have [feat] type)**
 
 
 #### "subject"
