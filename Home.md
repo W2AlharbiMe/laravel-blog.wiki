@@ -11,6 +11,7 @@
 - refactor: A code that neither fix bug nor adds a feature. (eg: You can use this when there is semantic changes like renaming a variable/ function name)
 - perf: A code that improves performance
 - style: A code that is related to styling
+- database: any change have been made in database folder
 - test: Adding new test or making changes to existing test
 
 #### the "Scope" is optional and must be one of the following mentioned below!
@@ -21,6 +22,10 @@
 - config: change in configurations
 - middleware: a new middleware have been added or a change to middleware
 - web: a change or a new code have been added to `web.php`
+- migration: a new migration have been added or changed existing migration
+- factory: a new factory have been added or changed existing factory
+- seed: a new seeder have been added or changed existing seeder
+
 
 #### "subject"
 - use imperative, present tense (eg: use "add" instead of "added" or "adds")
